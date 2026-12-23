@@ -12,8 +12,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@base44/sdk": "^0.8.49",
-    "@base44/vite-plugin": "^1.0.42",
+    "@base44/sdk": "^0.8.71",
+    "@base44/vite-plugin": "^1.0.56",
     "@capacitor/android": "^6.2.1",
     "@capacitor/app": "^6.0.3",
     "@capacitor/cli": "^6.2.1",
